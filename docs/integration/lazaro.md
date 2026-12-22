@@ -5,6 +5,10 @@ Lolin S2 Mini (ESP32-S2, one core, no FPU), esp-hal 1.2.2 set, two MG90S servos 
 MPU-6500, an RL policy at 50 Hz, Wi-Fi access point and USB console. Powered from the computer's
 USB port. Hand-off for the lead: nothing in the Lazaro repository changed.
 
+> **Owner's decision (2026-12-22): Lazaro gets no voice.** It stays an ESP32-S2, an IMU and two
+> servos, so nothing extra can disturb policy training and the get-up runs. The plan below is kept
+> only for reference; do not integrate it.
+
 **Recommendation:** buzzer only. Lazaro lives on a USB port with a 1.2 A limit and servos that
 already use 0.9 A of it; a speaker amplifier would push it over.
 
