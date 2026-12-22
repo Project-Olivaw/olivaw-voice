@@ -1,0 +1,24 @@
+# The device side: `voice-esp` (back ends, a library robots can depend on) and `voice-bench` (the
+# bench binary). Built only for Xtensa with the esp toolchain (rust-toolchain.toml, .cargo/).
+#
+#   . ~/export-esp.sh && cargo build --release                        buzzer bench for the ESP32
+#   cargo build --release --features voice-bench/pcm,voice-bench/clip  every back end
+#   cargo build-s2 --release                                          buzzer bench for the ESP32-S2
+[workspace]
+resolver = "2"
+members = ["voice-esp", "voice-bench"]
+default-members = ["voice-bench"]
+
+# esp-hal misbehaves unoptimised (timing, boot): keep dev builds at -Os.
+[profile.dev]
+opt-level = "s"
+
+[profile.release]
+codegen-units = 1
+debug = 2
+debug-assertions = false
+incremental = false
+lto = "fat"
+opt-level = "s"
+overflow-checks = false
+

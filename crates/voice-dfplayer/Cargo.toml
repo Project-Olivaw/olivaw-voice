@@ -1,0 +1,14 @@
+[package]
+name = "voice-dfplayer"
+description = "DFPlayer Mini / MP3-TF-16P serial protocol: frames, reply parser and a non-blocking command scheduler. no_std"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+voice-core.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,48 @@
+# olivaw-voice printed parts: the single source of truth for their dimensions.
+# Units in the key names. "[measure]" means the value was NOT measured on the part: it comes from
+# the seller's page or a typical part, and must be checked with calipers before printing.
+# Nothing here has been printed yet.
+
+[buzzer]
+# Bare passive buzzer "12085 16R" (Didacticas Electronicas BZ-PASIVO): "12mm x 8.2mm aprox".
+diameter_mm = 12.0          # [measure] seller: 12 mm
+height_mm = 8.5             # [measure] seller: 8.2 mm; 12085 parts are usually 8.5 mm
+pin_pitch_mm = 6.5          # [measure] typical 12 mm buzzers: 6.5 or 7.6 mm
+fit_mm = 0.2                # sliding fit per side
+
+[ky006]
+# KY-006 module (Didacticas Electronicas TAR-BUZZER): "1.85cm x 1.5cm".
+board_x_mm = 18.5           # [measure] seller
+board_y_mm = 15.0           # [measure] seller
+board_t_mm = 1.6            # [measure] typical FR4
+hole_diameter_mm = 3.0      # [measure] one mounting hole on most KY boards
+hole_from_edge_mm = 2.5     # [measure]
+buzzer_diameter_mm = 12.0   # [measure] the buzzer on the board
+
+[speaker]
+# PARL-8-1W-1020: "Parlante ovalado de 8 Ohm, 1W". The seller gives no size; "1020" is read as
+# 10 x 20 mm. Every number here is a guess until the part is on the bench.
+length_mm = 20.0            # [measure]
+width_mm = 10.0             # [measure]
+depth_mm = 4.0              # [measure] frame to back of the magnet
+flange_mm = 1.0             # [measure] the rim the speaker sits on
+fit_mm = 0.2
+
+[box]
+# Back cavity and port. A cavity of a few cm3 suits a micro speaker; the 15-20 cm3 often quoted
+# is for 28-40 mm speakers. The port tunes the cavity (Helmholtz) near the speaker's own
+# resonance to lift the lower register; the plug part closes it for the sealed comparison.
+cavity_cm3 = 12.0           # gross inside volume; bosses and the speaker take about 4 (CAD_REPORT.md)
+cavity_height_mm = 14.0     # inside height (the footprint follows from the volume)
+port_diameter_mm = 5.0
+port_length_mm = 8.0        # tube length through the wall and into the cavity
+wall_mm = 2.4               # three 0.4 mm perimeters each side would be 2.4 mm
+lid_mm = 2.0
+grille_slot_mm = 1.2
+insert_hole_mm = 4.0        # M3 heat-set insert
+clearance_hole_mm = 3.4     # M3 clearance
+flange_tab_mm = 8.0         # mounting tab width
+
+[print]
+bed_mm = 200.0
+speed_of_sound_m_s = 343.0

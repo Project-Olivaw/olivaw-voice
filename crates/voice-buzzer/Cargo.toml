@@ -1,0 +1,15 @@
+[package]
+name = "voice-buzzer"
+description = "Droid phrases reduced to one square-wave voice: (frequency, duration, duty) steps for a passive buzzer. no_std"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+voice-core.workspace = true
+libm.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,54 @@
+# olivaw-voice: one droid-voice description, several back ends.
+#
+# Host-tested crates are members of this workspace (stable Rust, `cargo test` from here).
+# `firmware/voice-esp` (esp-hal back ends) and `firmware/voice-bench` (the ESP32 bench binary) are
+# built only for Xtensa from inside `firmware/voice-bench` with the esp toolchain.
+#
+# Host gate: cargo fmt --check && cargo clippy --all-targets -- -D warnings && cargo test
+[workspace]
+resolver = "2"
+members = [
+    "crates/voice-core",
+    "crates/voice-pcm",
+    "crates/voice-buzzer",
+    "crates/voice-dfplayer",
+    "crates/voice-cli",
+]
+exclude = ["firmware/voice-esp", "firmware/voice-bench"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "MIT"
+repository = "https://github.com/Project-Olivaw/olivaw-voice"
+
+[workspace.dependencies]
+voice-core = { path = "crates/voice-core" }
+voice-pcm = { path = "crates/voice-pcm" }
+voice-buzzer = { path = "crates/voice-buzzer" }
+voice-dfplayer = { path = "crates/voice-dfplayer" }
+libm = "0.2"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+unwrap_used = "warn"
+expect_used = "warn"
+module_name_repetitions = "allow"
+cast_possible_truncation = "allow"
+cast_possible_wrap = "allow"
+cast_sign_loss = "allow"
+cast_lossless = "allow"
+cast_precision_loss = "allow"
+doc_markdown = "allow"
+many_single_char_names = "allow"
+similar_names = "allow"
+must_use_candidate = "allow"
+missing_panics_doc = "allow"
+
+[profile.dev]
+opt-level = 1

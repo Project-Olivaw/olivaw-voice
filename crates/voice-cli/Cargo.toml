@@ -1,0 +1,22 @@
+[package]
+name = "voice-cli"
+description = "Renders the droid sound bank to WAV files (amplifier and buzzer versions) and lays out the MP3-TF-16P microSD card"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[[bin]]
+name = "olivaw-voice"
+path = "src/main.rs"
+
+[dependencies]
+voice-core.workspace = true
+voice-pcm.workspace = true
+voice-buzzer.workspace = true
+voice-dfplayer.workspace = true
+
+[lints]
+workspace = true

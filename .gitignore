@@ -1,0 +1,6 @@
+.DS_Store
+target/
+target-xtensa/
+.venv/
+__pycache__/
+*.log

@@ -1,0 +1,15 @@
+[package]
+name = "voice-pcm"
+description = "Sample renderer for droid phrases (oscillators, ring modulation, resonant filter) and a 1-bit encoder for the I2S data line. no_std"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+voice-core.workspace = true
+libm.workspace = true
+
+[lints]
+workspace = true

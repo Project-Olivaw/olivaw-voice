@@ -1,0 +1,23 @@
+[build]
+target = "xtensa-esp32-none-elf"
+# Separate from the host crates' `target/` so device and host builds never fight over the lock.
+target-dir = "target-xtensa"
+
+[target.xtensa-esp32-none-elf]
+runner = "espflash flash --monitor --chip esp32"
+# GNU LD, as in esp-hal's own examples: esp-hal's linker script and no crt0.
+rustflags = ["-C", "link-arg=-Wl,-Tlinkall.x", "-C", "link-arg=-nostartfiles"]
+
+[target.xtensa-esp32s2-none-elf]
+runner = "espflash flash --monitor --chip esp32s2 --no-stub"
+rustflags = ["-C", "link-arg=-Wl,-Tlinkall.x", "-C", "link-arg=-nostartfiles"]
+
+[alias]
+# The ESP32-S2 (Lazaro's S2 Mini): cargo build-s2 --release
+build-s2 = "build -p voice-bench --target xtensa-esp32s2-none-elf --no-default-features --features voice-bench/esp32s2,voice-bench/buzzer"
+
+[unstable]
+build-std = ["core"]
+
+[env]
+ESP_LOG = "info"
