@@ -14,7 +14,7 @@ esp32s2 = ["esp-hal/esp32s2"]
 
 # The esp-* crates are pinned exactly, the set lazaro, sesame-fw, zancudo and olivaw-rover use
 # (esp-hal 1.2.2, embassy-time 0.5.1, embassy-sync 0.8.0). Robots on the esp-hal 1.1 line (ESTEL,
-# the car firmware the Jansen walker runs) copy these files instead: docs/06-firmware.md.
+# the car firmware POTRO runs) copy these files instead: docs/06-firmware.md.
 [dependencies]
 esp-hal = { version = "=1.2.2", features = ["unstable"] }
 embassy-time = "=0.5.1"

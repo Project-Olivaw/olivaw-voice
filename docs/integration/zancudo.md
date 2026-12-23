@@ -19,7 +19,7 @@ Taken (`hardware/params.toml`): 16 and 17 servo bus (UART2), 21 and 22 IMU, 2 LE
 | Clip player TX (via 1 kohm) | 14 | UART1 TX | UART2 is the servo bus |
 | Clip player BUSY | 35 | input | input-only pin |
 
-The same pins as ESTEL and the Jansen walker.
+The same pins as ESTEL and POTRO.
 
 ## Firmware
 

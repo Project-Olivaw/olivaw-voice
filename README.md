@@ -61,7 +61,7 @@ One phrase description, several back ends ([overview](docs/00-overview.md)):
 7. [Firmware integration](docs/06-firmware.md): the cargo feature, the runtime switch, events.
 8. [Bench bring-up](docs/07-bench.md): what to do with the parts on the table, step by step.
 9. Per robot: [ESTEL](docs/integration/estel.md), [Olivaw Rover](docs/integration/olivaw-rover.md),
-   [Jansen walker](docs/integration/jansen-walker.md), [Zancudo](docs/integration/zancudo.md),
+   [POTRO](docs/integration/potro.md), [Zancudo](docs/integration/zancudo.md),
    [Lazaro](docs/integration/lazaro.md).
 10. [Parts and order](docs/bom.md), [references](docs/papers.md).
 

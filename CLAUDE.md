@@ -37,7 +37,7 @@ hardware/cad/cad.sh                        # printed parts
 
 ## Things that will bite
 
-- The esp-* crates are pinned as one set (esp-hal 1.2.2). ESTEL and the Jansen walker run the
+- The esp-* crates are pinned as one set (esp-hal 1.2.2). ESTEL and POTRO (the Jansen-linkage walker) run the
   esp-hal 1.1 line: they copy `voice-esp` files and adapt the I2S constructor (docs/06-firmware.md).
 - A LEDC timer's frequency is shared by every channel on it: the buzzer needs a timer of its own.
 - The bench's `esp-println` prints on UART0; on the S2 Mini that is not the USB port.

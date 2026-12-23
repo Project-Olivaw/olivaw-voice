@@ -1,6 +1,6 @@
-# Jansen walker
+# P.O.T.R.O.
 
-Repository: [Project-Olivaw/jansen-walker](https://github.com/Project-Olivaw/jansen-walker).
+POTRO is the Jansen-linkage walker. Repository: [Project-Olivaw/potro](https://github.com/Project-Olivaw/potro).
 ESP32 DevKit V1, an L298N and two TT gearmotors; it runs the Olivaw car firmware (`olivaw-fw`)
 unchanged, on the esp-hal 1.1.2 line. Hand-off for the lead: nothing in either repository changed.
 

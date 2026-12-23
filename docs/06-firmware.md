@@ -70,7 +70,7 @@ Spawn one of `voice_esp::buzzer::run`, `voice_esp::pcm::run` or `voice_esp::clip
 `#[embassy_executor::task]` wrapper, exactly as `firmware/voice-bench/src/outputs.rs` does, with
 the robot's pins. Start it after the robot's safety-critical init (motors off), never before.
 
-## Robots on the esp-hal 1.1 line (ESTEL, the car firmware on the Jansen walker)
+## Robots on the esp-hal 1.1 line (ESTEL, the car firmware on POTRO)
 
 `voice-esp` is pinned to esp-hal 1.2.2 and cannot be linked next to 1.1.2. Those robots depend on
 the four host crates only (no esp-hal inside them) and copy the back end they need from
