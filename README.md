@@ -69,6 +69,12 @@ Printed parts (buzzer pod, KY-006 cradle, ported speaker box with a plug): `hard
 from `hardware/params.toml` by `hardware/cad/cad.sh`; sizes and the port tuning in
 [`CAD_REPORT.md`](hardware/cad/CAD_REPORT.md).
 
+## Print it
+
+[hardware/print/PRINT.md](hardware/print/PRINT.md) lists ready OrcaSlicer files, in printing order: open one, slice, upload, print.
+The settings are inside. Sliced, not printed yet: measure the bought parts first, their sizes
+are still guesses.
+
 ## Checks
 
 ```sh

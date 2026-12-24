@@ -1,0 +1,51 @@
+# What to print, in which plastic, with which care. `./print.sh` turns this into ready OrcaSlicer files and PRINT.md.
+# use:   fast (big shells, chassis) | strong (carries load) | fine (small visible detail) | fit (bearings, shafts, test pieces) | flex (TPU)
+# Optional per part: qty, optional, supports, infill, walls, brim, turn (degrees), swap_mm and swap_to, note. Meanings: olivaw-makerkit/starter/print/print.toml
+# PETG, no colour given in docs/bom.md: black, because it is on the shelf and these parts sit inside a robot. Speaker box: 3 walls and 30 %
+# infill, from docs/03-amplifier.md.
+
+max_hours = 7
+status = "**Sliced, not printed yet.** Every bought part's size is still a guess: measure it, correct `hardware/params.toml` and rebuild the CAD before printing."
+
+[steps]
+"1 buzzer" = "Measure the buzzer and the KY-006 board first."
+"2 speaker box" = "Measure the speaker first. Listen with the plug in and out."
+
+[[part]]
+stl = "cad/stl/buzzer-pod.stl"
+spool = "black PETG"
+use = "fit"
+step = "1 buzzer"
+turn = [180, 0, 0]
+supports = true
+note = "One per buzzer; the file has one. Prints sound hole down. Only the two mounting tabs stand on supports: break those off."
+
+[[part]]
+stl = "cad/stl/ky006-cradle.stl"
+spool = "black PETG"
+use = "fit"
+step = "1 buzzer"
+note = "Takes one M3 heat-set insert."
+
+[[part]]
+stl = "cad/stl/speaker-back.stl"
+spool = "black PETG"
+use = "fit"
+step = "2 speaker box"
+walls = "3"
+note = "Takes four M3 heat-set inserts. Seal the seam with a thin bead of hot glue or tape."
+
+[[part]]
+stl = "cad/stl/speaker-front.stl"
+spool = "black PETG"
+use = "fit"
+step = "2 speaker box"
+walls = "3"
+note = "Prints with the grille on the bed."
+
+[[part]]
+stl = "cad/stl/port-plug.stl"
+spool = "black PETG"
+use = "fit"
+step = "2 speaker box"
+note = "A light press fit in the port."

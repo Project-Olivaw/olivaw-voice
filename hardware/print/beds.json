@@ -1,0 +1,37 @@
+[
+ {
+  "file": "black-petg/01-buzzer.3mf",
+  "step": "1 buzzer",
+  "spool": "black PETG",
+  "use": "fit",
+  "swap_mm": 0,
+  "swap_to": "",
+  "parts": [
+   "ky006-cradle",
+   "buzzer-pod"
+  ],
+  "ok": true,
+  "grams": 4.1,
+  "hours": 0.31,
+  "warnings": [],
+  "pause": []
+ },
+ {
+  "file": "black-petg/02-speaker-box.3mf",
+  "step": "2 speaker box",
+  "spool": "black PETG",
+  "use": "fit",
+  "swap_mm": 0,
+  "swap_to": "",
+  "parts": [
+   "speaker-back",
+   "speaker-front",
+   "port-plug"
+  ],
+  "ok": true,
+  "grams": 14.2,
+  "hours": 0.91,
+  "warnings": [],
+  "pause": []
+ }
+]
